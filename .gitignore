@@ -1,0 +1,4 @@
+data/complaints.json
+data/complaints.json.tmp
+.env
+node_modules/

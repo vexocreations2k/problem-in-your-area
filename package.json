@@ -1,0 +1,1 @@
+{"name":"area-complaint-app","private":true,"scripts":{"start":"node server.js"},"dependencies":{"mongodb":"^6.22.0"}}
